@@ -1,5 +1,8 @@
 *.vim
 *.bkp.*
 *.test.*
+*.dev.*
 dev/
 
+node_modules
+dist
