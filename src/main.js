@@ -1,5 +1,4 @@
 import './assets/css/style.css'
-import './assets/css/custom.css'
 
 import { ViteSSG } from 'vite-ssg'
 import App from './App.vue'
