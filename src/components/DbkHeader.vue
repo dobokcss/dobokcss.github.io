@@ -7,6 +7,7 @@
                 <ul>
                     <li><RouterLink to="/">Dobok CSS</RouterLink></li>
                      <DbkEssentialSubMenu />
+                     <DbkComponentsSubMenu />
                     <li>
                         <a href="https://github.com/dobokcss/dobokcss" target="_blank" rel="noopener">Github</a>
                     </li>
@@ -18,4 +19,5 @@
 
 <script setup>
 import DbkEssentialSubMenu from '@/components/menu/essential/DbkEssentialSubMenu.vue'
+import DbkComponentsSubMenu from '@/components/menu/components/DbkComponentsSubMenu.vue'
 </script>
