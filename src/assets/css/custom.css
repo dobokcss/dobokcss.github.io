@@ -1,3 +1,8 @@
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
 
 .bg_gr .gr,
 .bg_gr .gr_flex,
