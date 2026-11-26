@@ -1,75 +1,5 @@
-<!DOCTYPE HTML>
-<html lang="pt-br">
-    <head>
-        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-154417688-1"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            gtag('config', 'UA-154417688-1');
-        </script>
-
-        <meta charset="UTF-8"/>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Layout | Dobok CSS</title>
-
-        <link rel="stylesheet" href="../../assets/css/style.css" type="text/css" media="all" />
-    </head>
-    <body>
-
-        <header class="bg_prm">
-            <div class="container">
-                <input type="checkbox" id="mn_h_bt" />
-                <label for="mn_h_bt" class="tx_lgt">&#9776;</label>
-                <nav class="mn_h mn_prm">
-                    <ul>
-                        <li><a href="../">Dobok CSS</a></li>
-                        <li>
-                            <a href="#">Essential</a>
-                            <ul>
-                                <li><a href="../menu">Menu</a></li>
-                                <li><a href="../layout">layout</a></li>
-                                <li><a href="../forms">Form</a></li>
-                                <li><a href="../tables">Table</a></li>
-                            </ul>
-                        </li>
-                        <!--li>
-                        <a href="#">Components</a>
-                        <ul>
-                            <li><a href="#">Acordion</a></li>
-                            <li><a href="#">Breadcrumb</a></li>
-                            <li><a href="#">Buttons</a></li>
-                            <li><a href="#">Card</a></li>
-                            <li><a href="#">Modal</a></li>
-                            <li><a href="#">Pagination</a></li>
-                        </ul>
-                    </li>
-                    <li>
-                        <a href="#">Content</a>
-                        <ul>
-                            <li><a href="#">Typogrephy</a></li>
-                            <li><a href="#">Imagens</a></li>
-                            <li><a href="#">Table</a></li>
-                        </ul>
-                    </li>
-                    <li>
-                        <a href="#">Utilities</a>
-                        <ul>
-                            <li><a href="#">Color</a></li>
-                            <li><a href="#">Background</a></li>
-                            <li><a href="#">Borders</a></li>
-                            <li><a href="#">Float</a></li>
-                            <li><a href="#">Link</a></li>
-                            <li><a href="#">Text</a></li>
-                        </ul>
-                        </li -->
-                        <li><a href="https://github.com/dobokcss/dobokcss">Github</a></li>
-                    </ul>
-                </nav>
-            </div>
-        </header>
-
+<template>
+    <main>
         <div class="container">
             <div class="fold mt_3">
                 <div class="row">
@@ -79,14 +9,7 @@
 
                     <div class="gr gr_12">
                         <ul class="lt_h lt_dropdown lt_dropdown_r fl_r">
-                            <li><a href="#">Essential +</a>
-                                <ul>
-                                    <li><a href="../menu">Menu</a></li>
-                                    <li><a href="../layout"><span class="tx_info">Layout</span></a></li>
-                                    <li><a href="../forms">Form</a></li>
-                                    <li><a href="../tables">Table</a></li>
-                                </ul>
-                            </li>
+                            <DbkEssentialSubMenu />
                         </ul>
                     </div>
                 </div>
@@ -175,7 +98,7 @@
                                     <details>
                                         <summary> View source code</summary>
                                         <div class="accordion-content">
-                                            <script src="https://gist.github.com/estefanionsantos/22ec1f5653a2f6c26aac526105f8d067.js"></script>
+                                            <DbkGist src="https://gist.github.com/estefanionsantos/22ec1f5653a2f6c26aac526105f8d067.js" />
                                         </div>
                                     </details>
                                 </div>
@@ -203,7 +126,7 @@
                                     <details>
                                         <summary> View source code</summary>
                                         <div class="accordion-content">
-                                            <script src="https://gist.github.com/estefanionsantos/544cbe5277b25db9a5c59e1206d53079.js"></script>
+                                            <DbkGist src="https://gist.github.com/estefanionsantos/544cbe5277b25db9a5c59e1206d53079.js" />
                                         </div>
                                     </details>
                                 </div>
@@ -229,7 +152,7 @@
                                     <details>
                                         <summary> View source code</summary>
                                         <div class="accordion-content">
-                                            <script src="https://gist.github.com/estefanionsantos/dee2bce1e6f90f2697cc6f8d5ec4d3b3.js"></script>
+                                            <DbkGist src="https://gist.github.com/estefanionsantos/dee2bce1e6f90f2697cc6f8d5ec4d3b3.js" />
                                         </div>
                                     </details>
                                 </div>
@@ -249,7 +172,7 @@
                                     <details>
                                         <summary>View source code</summary>
                                         <div class="accordion-content">
-                                            <script src="https://gist.github.com/estefanionsantos/2a543e93dbd612fccbdfd225e61f5c43.js"></script>
+                                            <DbkGist src="https://gist.github.com/estefanionsantos/2a543e93dbd612fccbdfd225e61f5c43.js" />
                                         </div>
                                     </details>
                                 </div>
@@ -271,7 +194,7 @@
                                     <details>
                                         <summary>View source code</summary>
                                         <div class="accordion-content">
-                                            <script src="https://gist.github.com/estefanionsantos/c47c5606c683ea3450a6c50fa5c86abf.js"></script>
+                                            <DbkGist src="https://gist.github.com/estefanionsantos/c47c5606c683ea3450a6c50fa5c86abf.js" />
                                         </div>
                                     </details>
                                 </div>
@@ -294,7 +217,7 @@
                                     <details>
                                         <summary>View source code</summary>
                                         <div class="accordion-content">
-                                            <script src="https://gist.github.com/estefanionsantos/c47c5606c683ea3450a6c50fa5c86abf.js"></script>
+                                            <DbkGist src="https://gist.github.com/estefanionsantos/c47c5606c683ea3450a6c50fa5c86abf.js" />
                                         </div>
                                     </details>
                                 </div>
@@ -304,30 +227,12 @@
                     </div>
                 </div>
 
-                <footer class="fold">
-                    <div class="container">
-                        <ul class="lt_h fl_r lk_info">
-                            <li>
-                                &copy; 2016 -
-                                <script type="text/javascript">
-                                    var date = new Date();
-                                    document.write(date.getFullYear());
-                                </script>
-                            </li>
-                            <li><a href="./">DobokCSS</a></li>
-                            <li>|</li>
-                            <li><a href="https://github.com/dobokcss/core">GitHub</a></li>
-                            <li>|</li>
-                            <li><a href="https://estefanionsantos.github.io/" title="@estefanionsantos">by: ens</a></li>
-                        </ul>
-                    </div>
-                </footer>
-
             </div>
         </div>
+    </main>
 
-    </body>
-</html>
+</template>
 
-
-
+<script setup>
+import DbkEssentialSubMenu from '@/components/menu/essential/DbkEssentialSubMenu.vue'
+</script>
