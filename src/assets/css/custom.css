@@ -84,3 +84,68 @@
 .accordion-content p {
     margin: 0;
 }
+
+
+input[id="mn_h_bt1"],
+input[id="mn_h_bt2"],
+input[id="mn_h_bt3"],
+input[id="mn_h_bt4"],
+input[id="mn_h_bt5"],
+input[id="mn_h_bt6"]
+{ display: none }
+
+label[for="mn_h_bt1"],
+label[for="mn_h_bt2"],
+label[for="mn_h_bt3"],
+label[for="mn_h_bt4"],
+label[for="mn_h_bt5"],
+label[for="mn_h_bt6"]
+{
+    width: 60px;
+    text-align: center;
+    display: none;
+    padding: 5px 15px;
+    font-size: 30px;
+    cursor: pointer
+}
+
+label[for="mn_h_bt1"]:hover,
+label[for="mn_h_bt2"]:hover,
+label[for="mn_h_bt3"]:hover,
+label[for="mn_h_bt4"]:hover,
+label[for="mn_h_bt5"]:hover,
+label[for="mn_h_bt6"]:hover
+{ background: rgba(50, 50, 50, 0.12) }
+
+label[for="mn_h_bt1"],
+label[for="mn_h_bt2"],
+label[for="mn_h_bt3"],
+label[for="mn_h_bt4"],
+label[for="mn_h_bt5"],
+label[for="mn_h_bt6"]
+{
+    display: none
+}
+
+#mn_h_bt1:checked ~ .mn_h,
+#mn_h_bt2:checked ~ .mn_h,
+#mn_h_bt3:checked ~ .mn_h,
+#mn_h_bt4:checked ~ .mn_h,
+#mn_h_bt5:checked ~ .mn_h,
+#mn_h_bt6:checked ~ .mn_h
+{
+    display: block
+}
+
+@media (max-width: 768px) {
+
+    label[for="mn_h_bt1"],
+    label[for="mn_h_bt2"],
+    label[for="mn_h_bt3"],
+    label[for="mn_h_bt4"],
+    label[for="mn_h_bt5"],
+    label[for="mn_h_bt6"]{
+        display: block;
+    }
+
+}
